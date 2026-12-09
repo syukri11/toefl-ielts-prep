@@ -2,7 +2,18 @@
 
 Platform belajar mandiri untuk **TOEFL iBT**, **TOEFL ITP**, dan **IELTS Academic**. Dibangun dengan Next.js, berjalan sepenuhnya di browser (local-first), dan bisa di-deploy ke Vercel.
 
+**Live demo:** [toefl-ielts-prep.vercel.app](https://toefl-ielts-prep.vercel.app)
+
 > Proyek ini independen. TOEFL dan IELTS adalah merek dagang resmi pemiliknya. LinguaPrep tidak berafiliasi dengan ETS, British Council, IDP, atau Cambridge. Semua soal adalah materi latihan original, bukan soal ujian resmi.
+
+## Konten saat ini
+
+- **672+ soal & task** siap pakai: reading, listening, grammar, vocabulary, writing, dan speaking.
+- **3 paket simulasi**: TOEFL iBT, TOEFL ITP, dan IELTS Academic.
+- **154 kata akademik** dengan flashcard SRS.
+- **12 topik grammar** dengan cheat sheet, contoh, kesalahan umum, dan latihan.
+- **32 lesson** dalam tiga kurikulum (12 + 8 + 12 minggu).
+- **AI Question Studio** untuk menambah soal baru tanpa batas dengan Gemini.
 
 ## Fitur
 
